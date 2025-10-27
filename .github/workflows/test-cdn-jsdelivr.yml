@@ -57,7 +57,7 @@ jobs:
             echo "Playwright tests failed due to a non-snapshot issue."
             exit 1
           fi
-      - uses: actions/upload-artifact@184d73b71b93c222403b2e7f1ffebe4508014249
+      - uses: actions/upload-artifact@330a01c490aca151604b8cf639adc76d48f6c5d4
         id: artifact-upload
         if: ${{ failure() && env.SNAPSHOT_DIFFERENCES == 'true' }}
         with:
